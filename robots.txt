@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jesus-salinas.github.io/sitemap.xml
+Sitemap: https://jesussalweb.github.io/sitemap.xml
